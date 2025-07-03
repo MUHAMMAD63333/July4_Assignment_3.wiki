@@ -1,4 +1,4 @@
 [[Home]]
 [[About]]
-[[YOU_DECIDE]]
+[[PRODUCT]]
 [[Contact]]
